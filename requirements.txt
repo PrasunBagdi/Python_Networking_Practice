@@ -1,0 +1,14 @@
+# HTTP clients
+requests
+httpx[http2]
+
+# Retries
+tenacity
+
+# Testing and mocking (used by the problem harnesses)
+pytest
+pytest-asyncio
+responses
+
+# Loading secrets from .env locally
+python-dotenv
